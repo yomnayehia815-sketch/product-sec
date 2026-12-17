@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop Products</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Shop</h1>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section">
+
+        <!-- Header -->
+        <div class="shop-header">
+
+            <h2>Give all you need</h2>
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search products..."
+                >
+            </div>
+
+        </div>
+
+        <div class="shop-content">
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+
+                <!-- Categories -->
+                <div class="filter-group">
+
+                    <h3>Category</h3>
+
+                    <div class="category-list">
+
+                        <button class="category-btn active" data-category="all">
+                            <span>All products</span>
+                            <span class="count">23</span>
+                        </button>
+
+                        <button class="category-btn" data-category="Watches">
+                            <span>Watches</span>
+                            <span class="count">5</span>
+                        </button>
+
+                        <button class="category-btn" data-category="Audio">
+                            <span>Audio</span>
+                            <span class="count">9</span>
+                        </button>
+
+                        <button class="category-btn" data-category="Phones">
+                            <span>Phones</span>
+                            <span class="count">3</span>
+                        </button>
+
+                        <button class="category-btn" data-category="Cameras">
+                            <span>Cameras</span>
+                            <span class="count">2</span>
+                        </button>
+
+                        <button class="category-btn" data-category="Accessories">
+                            <span>Accessories</span>
+                            <span class="count">4</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Price Filter -->
+                <div class="filter-group price-filter">
+
+                    <h3>Max price</h3>
+
+                    <div class="price-values">
+                        <span>$0</span>
+                        <span id="price-value">$900</span>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="price-range"
+                        min="0"
+                        max="900"
+                        value="900"
+                        step="10"
+                    >
+
+                </div>
+
+            </aside>
+
+            <!-- Products Area -->
+            <main class="products-area">
+
+                <!-- Toolbar -->
+                <div class="products-toolbar">
+
+                    <p>
+                        Showing
+                        <span id="products-count">6</span>
+                        products
+                    </p>
+
+                    <select id="sort-select">
+
+                        <option value="featured">Sort: Featured</option>
+
+                        <option value="low-high">
+                            Price: Low to High
+                        </option>
+
+                        <option value="high-low">
+                            Price: High to Low
+                        </option>
+
+                        <option value="name">
+                            Name: A to Z
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="products-grid">
+
+                    <!-- Product 1 -->
+                    <article class="product-card"
+                        data-name="Pulse Ultra Smartwatch"
+                        data-price="199"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=700"
+                        data-rate="4.9"
+                        data-reviews="1.4k">
+
+                        <div class="product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=700"
+                                alt="Pulse Ultra Smartwatch"
+                            >
+
+                            <span class="new-badge">New</span>
+                            <span class="product-category">Watches</span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <h3>Pulse Ultra Smartwatch</h3>
+
+                            <div class="product-details">
+
+                                <span class="rating">
+                                    ★ <span>4.9</span>
+                                    <small>(1.4k reviews)</small>
+                                </span>
+
+                                <strong>$199</strong>
+
+                            </div>
+
+                            <div class="product-actions">
+
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-btn">View</button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Product 2 -->
+                    <article class="product-card"
+                        data-name="Pulse Active Band"
+                        data-price="149"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=700"
+                        data-rate="4.7"
+                        data-reviews="980">
+
+                        <div class="product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=700"
+                                alt="Pulse Active Band"
+                            >
+
+                            <span class="product-category">Watches</span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <h3>Pulse Active Band</h3>
+
+                            <div class="product-details">
+
+                                <span class="rating">
+                                    ★ <span>4.7</span>
+                                    <small>(980 reviews)</small>
+                                </span>
+
+                                <strong>$149</strong>
+
+                            </div>
+
+                            <div class="product-actions">
+
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-btn">View</button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Product 3 -->
+                    <article class="product-card"
+                        data-name="Pulse Sport Edition"
+                        data-price="129"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700"
+                        data-rate="4.6"
+                        data-reviews="640">
+
+                        <div class="product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700"
+                                alt="Pulse Sport Edition"
+                            >
+
+                            <span class="product-category">Watches</span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <h3>Pulse Sport Edition</h3>
+
+                            <div class="product-details">
+
+                                <span class="rating">
+                                    ★ <span>4.6</span>
+                                    <small>(640 reviews)</small>
+                                </span>
+
+                                <strong>$129</strong>
+
+                            </div>
+
+                            <div class="product-actions">
+
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-btn">View</button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Product 4 -->
+                    <article class="product-card"
+                        data-name="Aura Minimal Watch"
+                        data-price="119"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=700"
+                        data-rate="4.5"
+                        data-reviews="420">
+
+                        <div class="product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=700"
+                                alt="Aura Minimal Watch"
+                            >
+
+                            <span class="new-badge">New</span>
+                            <span class="product-category">Watches</span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <h3>Aura Minimal Watch</h3>
+
+                            <div class="product-details">
+
+                                <span class="rating">
+                                    ★ <span>4.5</span>
+                                    <small>(420 reviews)</small>
+                                </span>
+
+                                <strong>$119</strong>
+
+                            </div>
+
+                            <div class="product-actions">
+
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-btn">View</button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Product 5 -->
+                    <article class="product-card"
+                        data-name="Pulse Rugged"
+                        data-price="169"
+                        data-category="Watches"
+                        data-image="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=700"
+                        data-rate="4.8"
+                        data-reviews="760">
+
+                        <div class="product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=700"
+                                alt="Pulse Rugged"
+                            >
+
+                            <span class="product-category">Watches</span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <h3>Pulse Rugged</h3>
+
+                            <div class="product-details">
+
+                                <span class="rating">
+                                    ★ <span>4.8</span>
+                                    <small>(760 reviews)</small>
+                                </span>
+
+                                <strong>$169</strong>
+
+                            </div>
+
+                            <div class="product-actions">
+
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-btn">View</button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Product 6 -->
+                    <article class="product-card"
+                        data-name="Studio Pro Headphones"
+                        data-price="89"
+                        data-category="Audio"
+                        data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700"
+                        data-rate="4.7"
+                        data-reviews="1.1k">
+
+                        <div class="product-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700"
+                                alt="Studio Pro Headphones"
+                            >
+
+                            <span class="product-category">Audio</span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <h3>Studio Pro Headphones</h3>
+
+                            <div class="product-details">
+
+                                <span class="rating">
+                                    ★ <span>4.7</span>
+                                    <small>(1.1k reviews)</small>
+                                </span>
+
+                                <strong>$89</strong>
+
+                            </div>
+
+                            <div class="product-actions">
+
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-btn">View</button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <!-- Empty Message -->
+                <p class="empty-message" id="empty-message">
+                    No products found.
+                </p>
+
+            </main>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
